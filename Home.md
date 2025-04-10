@@ -67,3 +67,97 @@
 | **Sobivus projekti tüübile**     | Sobib projektidele, kus nõuded on selged ja muutumatud | Sobib projektidele, kus nõuded võivad muutuda      | Sobib projektidele, kus toode peab pidevalt täiendama funktsioone |
 | **Riskide juhtimine**           | Madal risk, kuna kõik etapid on määratud, kuid hilised muudatused on keerulised | Paindlik, kuid võib tekitada probleeme hilisemates iteratsioonides | Madalam risk, kuna iga inkrement on väiksem ja hallatav |
 | **Funktsionaalsuse valmimise järjekord** | Toodet ei ole täielikult valmis enne, kui kõik etapid on lõpetatud | Iga iteratsioon toob täiendusi ja toode saab pidevalt valmis | Funktsionaalsus valmib igas inkrementis, kuid kogu süsteem valmib alles pärast kõiki inkremente |
+
+
+### Waterfall Model
+
+---
+
+## **Definition in Your Own Words**
+
+The Waterfall model is a **linear and sequential** development methodology where each project phase must be completed before moving on to the next. Each stage is clearly defined and follows a strict order—like water flowing down a waterfall.
+
+---
+
+## **Key Features**
+
+1. **Linear Approach**  
+   Each phase follows the previous one. A phase must be completed before the next begins.
+
+2. **Clearly Defined Stages and Tasks**  
+   Each stage is well-documented and structured (e.g., requirements gathering, design, development, testing).
+
+3. **Easy to Manage and Track**  
+   Because phases are separate, it's easier to monitor progress.
+
+4. **Stage Independence**  
+   While the order is fixed, each phase can operate relatively independently based on completed prior steps.
+
+---
+
+## **Example of the Waterfall Model**
+
+Example: In software development, first all product requirements are clearly defined. Then the team moves on to design, followed by development, testing, and finally deployment. Each phase is completed fully before the next one starts.
+
+---
+
+## **Diagram**
+
+![{EA406875-FD1C-4C96-B45A-B4FA2119CEEA}](https://github.com/user-attachments/assets/64e1527c-44eb-46ea-bff8-92cfb6843375)
+
+---
+
+## **Advantages**
+
+1. **Clear Stages and Goals**  
+   Each phase is well-defined and helps simplify project management.
+
+2. **Manageable Schedule**  
+   Since the stages are fixed in advance, time and resources can be planned precisely.
+
+3. **Defined Requirements from the Start**  
+   All requirements are identified up front, reducing scope changes later.
+
+---
+
+## **Disadvantages**
+
+1. **Inflexible to Changes**  
+   It’s difficult to make changes once a phase is complete.
+
+2. **Delayed Feedback**  
+   Feedback typically comes only after the product is fully developed, increasing the risk of late-stage problems.
+
+---
+
+## **Phases of the Waterfall Model**
+
+- **Requirements Gathering**  
+  All functional and non-functional requirements are identified and documented.
+
+- **System and Software Design**  
+  The system architecture and software design are created based on the requirements.
+
+- **Implementation (Development)**  
+  The software is developed according to the design specifications.
+
+- **Testing**  
+  The system is thoroughly tested to verify it meets the original requirements.
+
+- **Deployment**  
+  The finished product is delivered and implemented in the live environment.
+
+- **Maintenance**  
+  Post-deployment maintenance and updates may be needed, though it's not part of the original Waterfall model.
+
+---
+
+## **Comparison: Waterfall vs Iterative vs Incremental Models**
+
+| **Criteria**                     | **Waterfall Model**                                       | **Iterative Model**                                     | **Incremental Model**                                   |
+|----------------------------------|------------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|
+| **Approach**                     | Linear and sequential                                      | Cyclical (repeated iterations)                           | Growing (step-by-step functionality additions)           |
+| **Feedback Frequency**           | Late, after all stages are complete                        | Continuous, at the end of each iteration                 | Feedback available after each increment                  |
+| **Best Fit Projects**            | Clear, fixed requirements                                  | Projects where requirements may evolve                   | Projects needing constant updates and functionality add-ons |
+| **Risk Management**              | Lower risk if requirements are stable, but changes are hard | Flexible but risks can arise in later cycles             | Lower risk, as increments are small and manageable        |
+| **Function Delivery Order**      | Full product delivered only after all stages are complete  | Product evolves with each iteration                      | Functional parts are delivered with each increment        |
