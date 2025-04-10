@@ -17,7 +17,7 @@
 
 - **Lisa skeem või joonis**
     
-    ![Waterfall mudel](https://upload.wikimedia.org/wikipedia/commons/6/63/Waterfall_model.svg)
+    ![{EA406875-FD1C-4C96-B45A-B4FA2119CEEA}](https://github.com/user-attachments/assets/64e1527c-44eb-46ea-bff8-92cfb6843375)
     
 - **Eelised**
     
